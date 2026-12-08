@@ -8,3 +8,6 @@ print(get_random_dice_roll())
 print(get_random_dice_roll())
 print(get_random_dice_roll())
 print(get_random_dice_roll())
+
+#returns the same answer because randomint() is only called once, 
+#generating just one value
